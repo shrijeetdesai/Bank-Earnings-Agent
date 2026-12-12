@@ -1,0 +1,20 @@
+metric,label,value,unit,status,extractor,location,quote
+nii,Net interest income,25339.0,INR cr,PASS,rules,para 11,"Net interest income (NII) increased by 17.7% year-on-year to ₹ 25,339 crore (US$ 2.6 billion) in Q2-2027 from ₹ 21,529 crore"
+nim,Net interest margin,4.18,%,PASS,rules,para 12,Net interest margin was 4.18% in Q2-2027 compared to 4.36% in Q1-2027
+nonint,Non-interest income excl. treasury,8277.0,INR cr,PASS,rules,para 13,"Non-interest income, excluding treasury, increased by 12.5% year-on-year to ₹ 8,277 crore (US$ 864 million) in Q2-2027 from ₹ 7,356 crore"
+fee,Fee income,7795.0,INR cr,PASS,rules,para 14,"Fee income increased by 20.1% year-on-year to ₹ 7,795 crore (US$ 813 million) in Q2-2027 from ₹ 6,491 crore"
+opex,Operating expenses,12811.0,INR cr,PASS,rules,para 15,"Operating expenses increased by 8.5% year-on-year to ₹ 12,811 crore (US$ 1.3 billion) in Q2-2027 from ₹ 11,807 crore"
+cop,Core operating profit,20805.0,INR cr,PASS,rules,para 9,"Core operating profit increased by 21.8% year-on-year to ₹ 20,805 crore (US$ 2.2 billion) in Q2-2027 from ₹ 17,078 crore"
+provisions,Provisions (excl. tax),851.0,INR cr,PASS,rules,para 17,Provisions (excluding provision for tax) were ₹ 851 crore (US$ 89 million) in Q2-2027 compared to ₹ 914 crore
+treasury,Treasury income,-230.0,INR cr,PASS,rules,para 16,treasury loss of ₹ 230 crore
+pbt_xt,Profit before tax excl. treasury,19954.0,INR cr,PASS,rules,para 8,"Profit before tax excluding treasury increased by 23.4% to ₹ 19,954 crore (US$ 2.1 billion) in Q2-2027 compared to ₹ 16,164 crore"
+pbt,Profit before tax,19724.0,INR cr,PASS,rules,para 18,"Profit before tax increased by 20.4% year-on-year to ₹ 19,724 crore (US$ 2.1 billion) in Q2-2027 from ₹ 16,384 crore"
+pat,Profit after tax,14843.0,INR cr,PASS,rules,para 19,"Profit after tax increased by 20.1% year-on-year to ₹ 14,843 crore (US$ 1.5 billion) in Q2-2027 compared to ₹ 12,359 crore"
+advances,Total advances,1831580.0,INR cr,PASS,rules,para 22,"Total advances increased by 30.0% year-on-year and 12.3% sequentially to ₹ 18,31,580 crore"
+deposits,Total deposits,2049874.0,INR cr,PASS,rules,para 25,"Total period-end deposits increased by 27.1% year-on-year and 11.8% sequentially to ₹ 20,49,874 crore"
+casa,Average CASA ratio,35.8,%,PASS,rules,para 25,(CASA) ratio was 35.8%
+gnpa,Gross NPA ratio,1.2,%,PASS,rules,para 28,"gross NPA ratio was 1.20% at September 30, 2026 compared to 1.38%"
+nnpa,Net NPA ratio,0.3,%,PASS,rules,para 28,"net NPA ratio was 0.30% at September 30, 2026 compared to 0.35%"
+pcr,Provision coverage ratio,75.0,%,PASS,rules,para 28,provisioning coverage ratio on non-performing loans was 75.0%
+car,Total capital adequacy ratio,16.68,%,PASS,rules,para 31,"total capital adequacy ratio at September 30, 2026 was 16.68%"
+cet1,CET-1 ratio,16.01,%,PASS,rules,para 31,CET-1 ratio was 16.01%
